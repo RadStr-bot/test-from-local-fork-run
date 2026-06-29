@@ -1,0 +1,7 @@
+{
+  "type": "http://dataspecer.com/resources/local/semantic-model",
+  "modelId": "661cfa28-bfa4-4817-891e-52d75f7b6986",
+  "modelAlias": "abc",
+  "baseIri": "https://example.com/vocabulary#",
+  "entities": {}
+}
